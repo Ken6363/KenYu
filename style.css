@@ -88,6 +88,13 @@ header {
 p {
     margin-block: 0;
 }
+.photos {
+    padding: 3rem;
+}
+.photos h1 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
 footer {
     background-color: #222;
     padding: 1rem 1rem;
