@@ -29,10 +29,42 @@ header {
 .navigation a:hover {
     color: deepskyblue;
 }
-.section {
+.introduction {
     display: flex;
     justify-content: space-around;
     padding: 3rem;
+}
+.projects {
+    padding: 3rem;
+}
+.projects h1 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+.projects .grid {
+    display: flex;
+    justify-content: space-between;
+    grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+    gap: 1.5rem;
+}
+.projects .card {
+    width: 25%;
+    height: auto;
+    padding: 1rem;
+    background-color: #222;
+    border-radius: 0.5rem;
+    transition: transform 0.25s ease;
+    overflow: hidden;
+}
+.projects .card:hover {
+    transform: scale(1.05);
+}
+.projects span {
+    color: darkgrey;
+    font-size: 0.8rem;
+}
+.projects button {
+    align-self: flex-end;
 }
 .paragraph {
     display: grid;
@@ -48,9 +80,6 @@ p {
 }
 
 @media (max-width: 600px) {
-    body {
-        margin: 0.25rem;
-    }
     header {
         flex-direction: column;
         gap: 1rem;
@@ -61,7 +90,7 @@ p {
         justify-content: center;
         gap: 1rem;
     }
-    .section {
+    section {
         flex-direction: column;
         align-items: center;
         padding: 1.5rem 1rem;
@@ -75,5 +104,14 @@ p {
         width: 100%;
         font-size: clamp(1rem, 4vw, 1.5rem);
         text-align: center;
+    }
+    .projects .grid {
+        flex-direction: column;
+        grid-template-columns: none;
+        grid-template-rows: auto;
+    }
+    .projects .card {
+        width: 90%;
+        transition: transform 0.25s ease;
     }
 }
