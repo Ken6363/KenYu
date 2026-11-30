@@ -47,10 +47,12 @@ header {
 .projects .grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
-    grid-template-rows: repeat(auto-fit, minmax(3rem, 1fr));
+    grid-auto-rows: 1fr;
     gap: 1.5rem;
 }
 .projects .card {
+    display: flex;
+    flex-direction: column;
     height: auto;
     padding: 1rem;
     background-color: #222;
@@ -61,18 +63,24 @@ header {
 .projects .card:hover {
     transform: scale(1.05);
 }
+.projects .info{
+    flex: 1;
+}
 .projects span {
     color: darkgrey;
     font-size: 0.8rem;
 }
-.projects button {
+.projects .more {
+    align-self: flex-end;
+    margin-top: 1rem;
+    text-decoration: none;
     background-color: lightskyblue;
-    border: none;
+    padding: 0.1rem 0.2rem;
+    color: black;
     border-radius: 0.2rem;
-    object-position: right;
     transition: all 0.25s ease;
 }
-.projects button:hover {
+.projects .more:hover {
     background-color: deepskyblue;
     transform: scale(1.05);
 }
@@ -157,7 +165,6 @@ footer {
         text-align: center;
     }
     .projects .card {
-        width: 90%;
         transition: transform 0.25s ease;
     }
 }
