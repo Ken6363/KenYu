@@ -75,3 +75,28 @@ And neither would anyone that wanted to see my projects progress.
 I didn't screenshot the changes.(I might recreate them using the commit codes)
 
 **Total time spent: 2 hours 7 mins**
+
+# December 3: Started adding json files
+
+I didn't do a lot today.
+Started moving Data into json files.
+Changed some code slightly.
+Added a LICENSE file with MIT license.
+
+**Total time spent: 43mins**
+
+
+# December 4: Added json data files
+
+I added json data files to store the projects (and other things in the future).
+Changed all the projects to be stored in jsons.
+Implemented the javascript to load them.
+Main index.html changed from 64 lines to 37 lines, projects page went from 48 lines to 21 lines.
+This means I don't have to copy paste and have a good project structure.
+I have barely any lines of code and can read my code much easier.
+Planning on making my code even more readable and easy to edit.
+No big visual changes on the website, just added a new project, "Digg", into it.
+Updated the README. (I will add more things to it, trust me)
+Planning to recreate the visual changes.
+
+**Total time spent: 1h 32m**
